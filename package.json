@@ -32,9 +32,9 @@
     "replicad-opencascadejs": "^1.2.1",
     "rhino3dm": "^8.35.0",
     "three": "^0.187.0",
-    "three-bvh-csg": "^0.0.18",
+    "three-bvh-csg": "^0.0.19",
     "three-gpu-pathtracer": "^0.0.28",
-    "three-mesh-bvh": "^0.9.15",
+    "three-mesh-bvh": "^0.10.0",
     "wawoff2": "^2.0.1"
   }
 }
